@@ -1,431 +1,7 @@
 {
- "actualizado": "2026-11-29T19:36:13+00:00",
+ "actualizado": "2026-11-30T17:05:24+00:00",
  "fuente": "https://donarsangre.sanidadmadrid.org/moviles.aspx",
  "entradas": [
-  {
-   "fecha": "2026-11-26",
-   "municipio": "Madrid",
-   "lugar": "Avenida Bruselas esq. Plaza Venecia",
-   "direccion": "Avenida Bruselas esq. Plaza Venecia",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.4412,
-   "lon": -3.663,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-11-26",
-   "municipio": "Madrid",
-   "lugar": "Avenida de la Peseta",
-   "direccion": "Av. de la Peseta, 68",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.362,
-   "lon": -3.7554,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-11-26",
-   "municipio": "Madrid",
-   "lugar": "C/ Marqués de Corbera 46-48",
-   "direccion": "C/ Marqués de Corbera, 45-47",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.416782,
-   "lon": -3.703507,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-11-26",
-   "municipio": "Madrid",
-   "lugar": "Gran Vía (Red de San Luis)",
-   "direccion": "C/ Gran Vía esq. C/ Montera",
-   "tipo": "M",
-   "horarios": [
-    [
-     "11:00",
-     "20:45"
-    ]
-   ],
-   "lat": 40.42,
-   "lon": -3.7017,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-11-26",
-   "municipio": "Madrid",
-   "lugar": "Plaza República Dominicana",
-   "direccion": "Plaza República Dominicana, 2",
-   "tipo": "M",
-   "horarios": [
-    [
-     "16:45",
-     "21:00"
-    ]
-   ],
-   "lat": 40.4583727,
-   "lon": -3.6773716,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-11-26",
-   "municipio": "Madrid",
-   "lugar": "Universidad Saint Louis",
-   "direccion": "Av. del Valle,28",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "14:00"
-    ]
-   ],
-   "lat": 40.4437476,
-   "lon": -3.7162458,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-11-26",
-   "municipio": "Valdemoro",
-   "lugar": "Avenida de Andalucía",
-   "direccion": "Av. de Andalucía, 22",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "20:45"
-    ]
-   ],
-   "lat": 40.1918,
-   "lon": -3.6738,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-11-27",
-   "municipio": "Fuenlabrada",
-   "lugar": "C. Co. Plaza Estación",
-   "direccion": "C/ Hungría, 8, junto a Plaza Ayuntamiento",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:15",
-     "13:40"
-    ],
-    [
-     "17:15",
-     "20:40"
-    ]
-   ],
-   "lat": 40.283,
-   "lon": -3.801,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-11-27",
-   "municipio": "Griñón",
-   "lugar": "Griñón",
-   "direccion": "Rotonda Colifloreras",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:15",
-     "20:40"
-    ]
-   ],
-   "lat": 40.2136607,
-   "lon": -3.8581479,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-11-27",
-   "municipio": "Guadarrama",
-   "lugar": "Guadarrama",
-   "direccion": "Plaza Ayuntamiento",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:15",
-     "13:45"
-    ],
-    [
-     "17:15",
-     "20:45"
-    ]
-   ],
-   "lat": 40.6724354,
-   "lon": -4.0890384,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-11-27",
-   "municipio": "Madrid",
-   "lugar": "C/ Golondrina (junto estación tren Aravaca)",
-   "direccion": "C/ Golondrina esquina Avenida del Talgo",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.5419988,
-   "lon": -4.1268513,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-11-27",
-   "municipio": "Madrid",
-   "lugar": "Centro Comercial La Gavia",
-   "direccion": "C/ Adolfo Bioy Casares, 2 Salida 10 de la A3, Ensanche de Vallecas junto Carrefour",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.416782,
-   "lon": -3.703507,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-11-27",
-   "municipio": "Madrid",
-   "lugar": "Gran Vía (Red de San Luis)",
-   "direccion": "C/ Gran Vía esq. C/ Montera",
-   "tipo": "M",
-   "horarios": [
-    [
-     "11:00",
-     "20:45"
-    ]
-   ],
-   "lat": 40.42,
-   "lon": -3.7017,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-11-27",
-   "municipio": "Madrid",
-   "lugar": "Paseo de las Delicias, 51",
-   "direccion": "C/ Ferrocarril, 7",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.5394218,
-   "lon": -4.1566561,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-11-27",
-   "municipio": "Rivas-Vaciamadrid",
-   "lugar": "Rivas Futura (estacionamiento)",
-   "direccion": "Av. Aurelio Álvarez, 4, frente a Cafetería Williamsburg",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "20:45"
-    ]
-   ],
-   "lat": 40.3416,
-   "lon": -3.5221,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-11-27",
-   "municipio": "Villaviciosa de Odón",
-   "lugar": "Avenida Príncipe de Asturias",
-   "direccion": "Avenida Príncipe de Asturias, 163 delante del Coliseo de la Cultura",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:15",
-     "20:45"
-    ]
-   ],
-   "lat": 40.3573787,
-   "lon": -3.9002334,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-11-28",
-   "municipio": "Arroyomolinos",
-   "lugar": "Arroyomolinos C.Co. Xanadú",
-   "direccion": "Autovía A5- salida 22, frente puerta Restauración junto al acuario",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:15",
-     "13:45"
-    ]
-   ],
-   "lat": 40.2729225,
-   "lon": -3.9157978,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-11-28",
-   "municipio": "Madrid",
-   "lugar": "Centro Comercial La Gavia",
-   "direccion": "C/ Adolfo Bioy Casares, 2 Salida 10 de la A3, Ensanche de Vallecas junto a Carrefour",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.416782,
-   "lon": -3.703507,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-11-28",
-   "municipio": "Madrid",
-   "lugar": "Gran Vía (Red de San Luis)",
-   "direccion": "C/ Gran Vía esq. C/ Montera",
-   "tipo": "M",
-   "horarios": [
-    [
-     "11:00",
-     "20:45"
-    ]
-   ],
-   "lat": 40.42,
-   "lon": -3.7017,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-11-28",
-   "municipio": "Villaviciosa de Odón",
-   "lugar": "Avd. Príncipe de Asturias",
-   "direccion": "Avd. Príncipe de Asturias, 163 delante del Coliseo de la Cultura",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:15",
-     "13:45"
-    ]
-   ],
-   "lat": 40.3573787,
-   "lon": -3.9002334,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-11-29",
-   "municipio": "Arroyomolinos",
-   "lugar": "Arroyomolinos C.Co. Xanadú",
-   "direccion": "Autovía A5- salida 22, frente puerta Restauración junto al acuario",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:15",
-     "13:45"
-    ]
-   ],
-   "lat": 40.2729225,
-   "lon": -3.9157978,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-11-29",
-   "municipio": "El Molar",
-   "lugar": "El Molar",
-   "direccion": "Plaza Mayor del Molar",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:15",
-     "13:45"
-    ]
-   ],
-   "lat": 40.7345156,
-   "lon": -3.5832364,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-11-29",
-   "municipio": "Madrid",
-   "lugar": "Centro Comercial La Gavia",
-   "direccion": "C/ Adolfo Bioy Casares, 2 Salida 10 de la A3, Ensanche de Vallecas junto Carrefour",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.416782,
-   "lon": -3.703507,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-11-29",
-   "municipio": "Madrid",
-   "lugar": "Glorieta de Bilbao (Fuencarral)",
-   "direccion": "C/ Fuencarral, 121",
-   "tipo": "M",
-   "horarios": [
-    [
-     "16:45",
-     "21:15"
-    ]
-   ],
-   "lat": 40.4305,
-   "lon": -3.7033,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-11-29",
-   "municipio": "Madrid",
-   "lugar": "Gran Vía (Red de San Luis)",
-   "direccion": "C/ Gran Vía esq. C/ Montera",
-   "tipo": "M",
-   "horarios": [
-    [
-     "11:00",
-     "20:45"
-    ]
-   ],
-   "lat": 40.42,
-   "lon": -3.7017,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-11-29",
-   "municipio": "Madrid",
-   "lugar": "Iglesia Dios Sociedad Misionera",
-   "direccion": "C/ Eugenio Selles, 3",
-   "tipo": "S",
-   "horarios": [
-    [
-     "11:00",
-     "15:00"
-    ]
-   ],
-   "lat": 40.3955543,
-   "lon": -3.6997728,
-   "precision": "direccion"
-  },
   {
    "fecha": "2026-11-30",
    "municipio": "Madrid",
@@ -438,8 +14,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.4717031,
-   "lon": -3.581718,
+   "lat": 40.4733118,
+   "lon": -3.5819979,
    "precision": "direccion"
   },
   {
@@ -454,8 +30,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.2872606,
-   "lon": -3.7372184,
+   "lat": 40.2977669,
+   "lon": -3.7361099,
    "precision": "direccion"
   },
   {
@@ -658,8 +234,8 @@
      "20:45"
     ]
    ],
-   "lat": 40.459977,
-   "lon": -3.4737245,
+   "lat": 40.460056,
+   "lon": -3.4737342,
    "precision": "direccion"
   },
   {
@@ -738,9 +314,9 @@
      "21:00"
     ]
    ],
-   "lat": 40.3496255,
-   "lon": -3.8315924,
-   "precision": "direccion"
+   "lat": null,
+   "lon": null,
+   "precision": "sin_ubicacion"
   },
   {
    "fecha": "2026-12-02",
@@ -802,9 +378,9 @@
      "20:15"
     ]
    ],
-   "lat": 40.3625,
-   "lon": -4.3986503,
-   "precision": "municipio"
+   "lat": null,
+   "lon": null,
+   "precision": "sin_ubicacion"
   },
   {
    "fecha": "2026-12-03",
@@ -982,8 +558,8 @@
      "20:00"
     ]
    ],
-   "lat": 40.4611805,
-   "lon": -3.4901993,
+   "lat": 40.4619067,
+   "lon": -3.4853504,
    "precision": "direccion"
   },
   {
@@ -1034,8 +610,8 @@
      "20:45"
     ]
    ],
-   "lat": 40.2966406,
-   "lon": -3.8343653,
+   "lat": 40.2998792,
+   "lon": -3.8411166,
    "precision": "direccion"
   },
   {
@@ -1050,8 +626,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.3879741,
-   "lon": -3.6997807,
+   "lat": 40.3868322,
+   "lon": -3.701474,
    "precision": "direccion"
   },
   {
@@ -1246,8 +822,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.5784228,
-   "lon": -3.9526875,
+   "lat": 40.5772104,
+   "lon": -3.950626,
    "precision": "direccion"
   },
   {
