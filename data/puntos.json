@@ -1,143 +1,7 @@
 {
- "actualizado": "2026-12-01T00:25:27+00:00",
+ "actualizado": "2026-12-01T23:58:55+00:00",
  "fuente": "https://donarsangre.sanidadmadrid.org/moviles.aspx",
  "entradas": [
-  {
-   "fecha": "2026-11-30",
-   "municipio": "Madrid",
-   "lugar": "Avenida Logroño, 120",
-   "direccion": "Avenida Logroño, 120 junto Farmacia frente Centro de Salud",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.4733118,
-   "lon": -3.5819979,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-11-30",
-   "municipio": "Madrid",
-   "lugar": "Centro Comercial Pasillo Verde",
-   "direccion": "C/ Toledo, 153",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.2977669,
-   "lon": -3.7361099,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-11-30",
-   "municipio": "Madrid",
-   "lugar": "Colegio Santa Gema",
-   "direccion": "C/ Escalona, 59 junto a Iglesia",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "14:00"
-    ],
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.3958149,
-   "lon": -3.7612302,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-11-30",
-   "municipio": "Madrid",
-   "lugar": "Gran Vía (Red de San Luis)",
-   "direccion": "C/ Gran Vía esq. C/ Montera",
-   "tipo": "M",
-   "horarios": [
-    [
-     "11:00",
-     "20:45"
-    ]
-   ],
-   "lat": 40.42,
-   "lon": -3.7017,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-11-30",
-   "municipio": "Madrid",
-   "lugar": "Ies Moratalaz",
-   "direccion": "C/ Corregidor Diego Valderrábanos, 35. Salón de Actos antiguo en gimnasio.",
-   "tipo": "S",
-   "horarios": [
-    [
-     "15:45",
-     "20:00"
-    ]
-   ],
-   "lat": 40.416782,
-   "lon": -3.703507,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-11-30",
-   "municipio": "Madrid",
-   "lugar": "Jcdecaux",
-   "direccion": "Avenida de Aragón, 328",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "14:00"
-    ]
-   ],
-   "lat": 40.4474096,
-   "lon": -3.5506213,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-11-30",
-   "municipio": "Madrid",
-   "lugar": "Lantania",
-   "direccion": "C/ Sobrado, 2",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "14:00"
-    ]
-   ],
-   "lat": 40.5095797,
-   "lon": -3.6929815,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-11-30",
-   "municipio": "Madrid",
-   "lugar": "Upm Campus Sur",
-   "direccion": "C/ Alan Turing A3- Km6- Campus Sur, junto biblioteca",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "14:00"
-    ],
-    [
-     "16:00",
-     "20:00"
-    ]
-   ],
-   "lat": 40.416782,
-   "lon": -3.703507,
-   "precision": "municipio"
-  },
   {
    "fecha": "2026-12-01",
    "municipio": "Alcorcón",
@@ -234,8 +98,8 @@
      "20:45"
     ]
    ],
-   "lat": 40.460056,
-   "lon": -3.4737342,
+   "lat": 40.4617338,
+   "lon": -3.4654629,
    "precision": "direccion"
   },
   {
@@ -458,8 +322,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.4762758,
-   "lon": -3.6452243,
+   "lat": 40.476779,
+   "lon": -3.6429381,
    "precision": "direccion"
   },
   {
@@ -538,8 +402,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.4687434,
-   "lon": -3.6734022,
+   "lat": 40.466372,
+   "lon": -3.675021,
    "precision": "direccion"
   },
   {
@@ -558,8 +422,8 @@
      "20:00"
     ]
    ],
-   "lat": 40.4618226,
-   "lon": -3.485397,
+   "lat": 40.4611805,
+   "lon": -3.4901993,
    "precision": "direccion"
   },
   {
@@ -574,8 +438,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.3520581,
-   "lon": -3.8221537,
+   "lat": 40.353481,
+   "lon": -3.81859,
    "precision": "direccion"
   },
   {
@@ -610,8 +474,8 @@
      "20:45"
     ]
    ],
-   "lat": 40.2978771,
-   "lon": -3.8325479,
+   "lat": 40.2998792,
+   "lon": -3.8411166,
    "precision": "direccion"
   },
   {
@@ -626,8 +490,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.3868322,
-   "lon": -3.701474,
+   "lat": 40.3833189,
+   "lon": -3.6973715,
    "precision": "direccion"
   },
   {
@@ -854,8 +718,8 @@
      "13:30"
     ]
    ],
-   "lat": 40.3382699,
-   "lon": -3.3815369,
+   "lat": 40.3381057,
+   "lon": -3.3813793,
    "precision": "direccion"
   },
   {
