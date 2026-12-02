@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T23:58:55+00:00",
+ "actualizado": "2026-12-02T09:31:48+00:00",
  "fuente": "https://donarsangre.sanidadmadrid.org/moviles.aspx",
  "entradas": [
   {
@@ -98,8 +98,8 @@
      "20:45"
     ]
    ],
-   "lat": 40.4617338,
-   "lon": -3.4654629,
+   "lat": 40.460056,
+   "lon": -3.4737342,
    "precision": "direccion"
   },
   {
@@ -306,8 +306,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.4716305,
-   "lon": -3.6506038,
+   "lat": 40.4698333,
+   "lon": -3.6514725,
    "precision": "direccion"
   },
   {
@@ -322,8 +322,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.476779,
-   "lon": -3.6429381,
+   "lat": 40.4757938,
+   "lon": -3.6394202,
    "precision": "direccion"
   },
   {
@@ -402,8 +402,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.466372,
-   "lon": -3.675021,
+   "lat": 40.4687434,
+   "lon": -3.6734022,
    "precision": "direccion"
   },
   {
@@ -474,8 +474,8 @@
      "20:45"
     ]
    ],
-   "lat": 40.2998792,
-   "lon": -3.8411166,
+   "lat": 40.2966406,
+   "lon": -3.8343653,
    "precision": "direccion"
   },
   {
@@ -490,8 +490,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.3833189,
-   "lon": -3.6973715,
+   "lat": 40.3879741,
+   "lon": -3.6997807,
    "precision": "direccion"
   },
   {
@@ -686,8 +686,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.5772104,
-   "lon": -3.950626,
+   "lat": 40.5784228,
+   "lon": -3.9526875,
    "precision": "direccion"
   },
   {
@@ -718,8 +718,8 @@
      "13:30"
     ]
    ],
-   "lat": 40.3381057,
-   "lon": -3.3813793,
+   "lat": 40.3382699,
+   "lon": -3.3815369,
    "precision": "direccion"
   },
   {
@@ -817,6 +817,262 @@
    "lat": 40.4346528,
    "lon": -3.814834,
    "precision": "municipio"
+  },
+  {
+   "fecha": "2026-12-07",
+   "municipio": "Casarrubuelos",
+   "lugar": "Casarrubuelos C/ Ciudad Real",
+   "direccion": "C/ Ciudad Real s/n junto Centro de Salud Casarrubuelos",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:15",
+     "13:30"
+    ]
+   ],
+   "lat": 40.1726535,
+   "lon": -3.8261591,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-07",
+   "municipio": "Hoyo de Manzanares",
+   "lugar": "Hoyo de Manzanares",
+   "direccion": "Plaza de la Caldereta",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:15",
+     "13:30"
+    ]
+   ],
+   "lat": 40.622261,
+   "lon": -3.9070982,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-07",
+   "municipio": "Los Molinos",
+   "lugar": "Los Molinos",
+   "direccion": "C/ Dalias junto Plaza de Toros Los Molinos",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:30",
+     "13:30"
+    ]
+   ],
+   "lat": 40.7133582,
+   "lon": -4.0753813,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-07",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-07",
+   "municipio": "Quijorna",
+   "lugar": "Quijorna",
+   "direccion": "Parque de la Nabera dentro del parque",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:30",
+     "13:30"
+    ]
+   ],
+   "lat": 40.4288344,
+   "lon": -4.0584064,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-07",
+   "municipio": "Venturada",
+   "lugar": "Venturada-Urbanización Cotos Monterrey",
+   "direccion": "C/ del Puerto de Despeñaperros esq. Avda. De Monterrey junto restaurante Génova",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:20",
+     "13:45"
+    ]
+   ],
+   "lat": 40.7984762,
+   "lon": -3.6207276,
+   "precision": "municipio"
+  },
+  {
+   "fecha": "2026-12-07",
+   "municipio": "Villarejo de Salvanés",
+   "lugar": "Castillo",
+   "direccion": "C/ San José, junto al Castillo",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:30",
+     "13:30"
+    ]
+   ],
+   "lat": 40.1678,
+   "lon": -3.2745,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-08",
+   "municipio": "Madrid",
+   "lugar": "Glorieta de Bilbao (Fuencarral)",
+   "direccion": "C/ Fuencarral, 121",
+   "tipo": "M",
+   "horarios": [
+    [
+     "09:45",
+     "14:15"
+    ]
+   ],
+   "lat": 40.4305,
+   "lon": -3.7033,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-08",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-09",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-10",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-11",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-12",
+   "municipio": "Madrid",
+   "lugar": "Glorieta de Bilbao (Fuencarral)",
+   "direccion": "C/ Fuencarral, 121",
+   "tipo": "M",
+   "horarios": [
+    [
+     "16:45",
+     "21:15"
+    ]
+   ],
+   "lat": 40.4305,
+   "lon": -3.7033,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-12",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-13",
+   "municipio": "Madrid",
+   "lugar": "Glorieta de Bilbao (Fuencarral)",
+   "direccion": "C/ Fuencarral, 121",
+   "tipo": "M",
+   "horarios": [
+    [
+     "16:45",
+     "21:15"
+    ]
+   ],
+   "lat": 40.4305,
+   "lon": -3.7033,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-13",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
   }
  ]
 }
