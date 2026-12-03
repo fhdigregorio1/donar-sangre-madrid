@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T05:12:33+00:00",
+ "actualizado": "2026-12-03T13:56:26+00:00",
  "fuente": "https://donarsangre.sanidadmadrid.org/moviles.aspx",
  "entradas": [
   {
@@ -98,8 +98,8 @@
      "20:45"
     ]
    ],
-   "lat": 40.459977,
-   "lon": -3.4737245,
+   "lat": 40.4606484,
+   "lon": -3.4705038,
    "precision": "direccion"
   },
   {
@@ -162,8 +162,8 @@
      "20:00"
     ]
    ],
-   "lat": 40.3872176,
-   "lon": -3.6605874,
+   "lat": 40.3855242,
+   "lon": -3.6619286,
    "precision": "direccion"
   },
   {
@@ -322,8 +322,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.4762758,
-   "lon": -3.6452243,
+   "lat": 40.4757938,
+   "lon": -3.6394202,
    "precision": "direccion"
   },
   {
@@ -402,8 +402,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.4687434,
-   "lon": -3.6734022,
+   "lat": 40.4719678,
+   "lon": -3.6745912,
    "precision": "direccion"
   },
   {
@@ -422,8 +422,8 @@
      "20:00"
     ]
    ],
-   "lat": 40.4611805,
-   "lon": -3.4901993,
+   "lat": 40.4619067,
+   "lon": -3.4853504,
    "precision": "direccion"
   },
   {
@@ -474,8 +474,8 @@
      "20:45"
     ]
    ],
-   "lat": 40.2998792,
-   "lon": -3.8411166,
+   "lat": 40.2997973,
+   "lon": -3.8317034,
    "precision": "direccion"
   },
   {
@@ -678,7 +678,7 @@
    "fecha": "2026-12-05",
    "municipio": "Torrelodones",
    "lugar": "Torrelodones - Colonia",
-   "direccion": "C/ Jesusa Lara, junto Casa de Cultura",
+   "direccion": "C/ Jesusa Lara, junto Carrefour Express",
    "tipo": "M",
    "horarios": [
     [
@@ -686,8 +686,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.5784228,
-   "lon": -3.9526875,
+   "lat": 40.5772104,
+   "lon": -3.950626,
    "precision": "direccion"
   },
   {
@@ -718,8 +718,8 @@
      "13:30"
     ]
    ],
-   "lat": 40.3382699,
-   "lon": -3.3815369,
+   "lat": 40.3381057,
+   "lon": -3.3813793,
    "precision": "direccion"
   },
   {
@@ -788,19 +788,19 @@
   },
   {
    "fecha": "2026-12-06",
-   "municipio": "Navacerrada",
-   "lugar": "Paseo de los Españoles",
-   "direccion": "Paseo de los Españoles",
+   "municipio": "Pelayos de la Presa",
+   "lugar": "Pelayos de la Presa",
+   "direccion": "C/ La Solana, 1-frente a supermercado",
    "tipo": "M",
    "horarios": [
     [
-     "10:15",
-     "13:45"
+     "10:30",
+     "13:15"
     ]
    ],
-   "lat": 40.7284,
-   "lon": -4.016,
-   "precision": "verificada"
+   "lat": 40.3630512,
+   "lon": -4.334293,
+   "precision": "direccion"
   },
   {
    "fecha": "2026-12-06",
@@ -942,8 +942,8 @@
      "13:45"
     ]
    ],
-   "lat": 40.2938599,
-   "lon": -3.9143028,
+   "lat": 40.2939335,
+   "lon": -3.914409,
    "precision": "direccion"
   },
   {
@@ -1118,8 +1118,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.4469129,
-   "lon": -3.6915983,
+   "lat": 40.4397891,
+   "lon": -3.6917287,
    "precision": "direccion"
   },
   {
@@ -1262,8 +1262,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.548365,
-   "lon": -3.6330867,
+   "lat": 40.5487729,
+   "lon": -3.6331612,
    "precision": "direccion"
   },
   {
@@ -1390,8 +1390,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.44609,
-   "lon": -3.591968,
+   "lat": 40.4448872,
+   "lon": -3.5869776,
    "precision": "direccion"
   },
   {
@@ -1422,8 +1422,8 @@
      "20:45"
     ]
    ],
-   "lat": 40.4422874,
-   "lon": -3.3611474,
+   "lat": 40.4451717,
+   "lon": -3.3639433,
    "precision": "direccion"
   },
   {
@@ -1458,8 +1458,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.44609,
-   "lon": -3.591968,
+   "lat": 40.4448872,
+   "lon": -3.5869776,
    "precision": "direccion"
   },
   {
@@ -1554,8 +1554,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.44609,
-   "lon": -3.591968,
+   "lat": 40.4448872,
+   "lon": -3.5869776,
    "precision": "direccion"
   },
   {
