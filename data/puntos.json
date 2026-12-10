@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T19:05:36+00:00",
+ "actualizado": "2026-12-10T01:47:46+00:00",
  "fuente": "https://donarsangre.sanidadmadrid.org/moviles.aspx",
  "entradas": [
   {
@@ -110,8 +110,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.3921471,
-   "lon": -3.6761917,
+   "lat": 40.3956295,
+   "lon": -3.6801486,
    "precision": "direccion"
   },
   {
@@ -190,8 +190,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.3921471,
-   "lon": -3.6761917,
+   "lat": 40.3956295,
+   "lon": -3.6801486,
    "precision": "direccion"
   },
   {
@@ -206,9 +206,9 @@
      "21:00"
     ]
    ],
-   "lat": null,
-   "lon": null,
-   "precision": "sin_ubicacion"
+   "lat": 40.5487837,
+   "lon": -3.6332263,
+   "precision": "direccion"
   },
   {
    "fecha": "2026-12-11",
@@ -366,8 +366,8 @@
      "20:45"
     ]
    ],
-   "lat": 40.4407603,
-   "lon": -3.3575323,
+   "lat": 40.4451717,
+   "lon": -3.3639433,
    "precision": "direccion"
   },
   {
@@ -822,8 +822,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.3921471,
-   "lon": -3.6761917,
+   "lat": 40.3956295,
+   "lon": -3.6801486,
    "precision": "direccion"
   },
   {
@@ -854,8 +854,8 @@
      "20:45"
     ]
    ],
-   "lat": 40.3991896,
-   "lon": -3.4844908,
+   "lat": 40.3992166,
+   "lon": -3.4846014,
    "precision": "direccion"
   },
   {
