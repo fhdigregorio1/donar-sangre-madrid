@@ -1,119 +1,7 @@
 {
- "actualizado": "2026-12-10T01:47:46+00:00",
+ "actualizado": "2026-12-10T21:00:17+00:00",
  "fuente": "https://donarsangre.sanidadmadrid.org/moviles.aspx",
  "entradas": [
-  {
-   "fecha": "2026-12-09",
-   "municipio": "Madrid",
-   "lugar": "C/ Doctor Esquerdo",
-   "direccion": "C/ Doctor Esquerdo, 140",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.4054,
-   "lon": -3.6716,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-12-09",
-   "municipio": "Madrid",
-   "lugar": "Gran Vía (Red de San Luis)",
-   "direccion": "C/ Gran Vía esq. C/ Montera",
-   "tipo": "M",
-   "horarios": [
-    [
-     "11:00",
-     "20:45"
-    ]
-   ],
-   "lat": 40.42,
-   "lon": -3.7017,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-12-09",
-   "municipio": "Madrid",
-   "lugar": "Guzmán el Bueno",
-   "direccion": "C/ Fernández de los Ríos, 76 esq. C/ Guzmán el Bueno",
-   "tipo": "M",
-   "horarios": [
-    [
-     "16:45",
-     "21:15"
-    ]
-   ],
-   "lat": 40.4354025,
-   "lon": -3.7135328,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-09",
-   "municipio": "Madrid",
-   "lugar": "Martínez de la Riva, esquina C/ Peña Gorbea",
-   "direccion": "C/ Martínez de la Riva esquina C/ Peña Gorbea",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.3940766,
-   "lon": -3.6662813,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-09",
-   "municipio": "Madrid",
-   "lugar": "Paseo Alberto Palacios",
-   "direccion": "Pº Alberto Palacios, 18, frente al Mercado",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.3465,
-   "lon": -3.7111,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-12-09",
-   "municipio": "Madrid",
-   "lugar": "Plaza Manuel Becerra",
-   "direccion": "C/ Doctor Gómez Ulla, 2 esquina Plaza Manuel Becerra",
-   "tipo": "M",
-   "horarios": [
-    [
-     "16:45",
-     "21:00"
-    ]
-   ],
-   "lat": 40.4288141,
-   "lon": -3.6679881,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-09",
-   "municipio": "Madrid",
-   "lugar": "Repsol",
-   "direccion": "C/ Méndez Álvaro, 44",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "14:00"
-    ]
-   ],
-   "lat": 40.3956295,
-   "lon": -3.6801486,
-   "precision": "direccion"
-  },
   {
    "fecha": "2026-12-10",
    "municipio": "Fuenlabrada",
@@ -190,8 +78,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.3956295,
-   "lon": -3.6801486,
+   "lat": 40.4036427,
+   "lon": -3.6890776,
    "precision": "direccion"
   },
   {
@@ -206,8 +94,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.5487837,
-   "lon": -3.6332263,
+   "lat": 40.548365,
+   "lon": -3.6330867,
    "precision": "direccion"
   },
   {
@@ -334,8 +222,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.44609,
-   "lon": -3.591968,
+   "lat": 40.4448872,
+   "lon": -3.5869776,
    "precision": "direccion"
   },
   {
@@ -366,8 +254,8 @@
      "20:45"
     ]
    ],
-   "lat": 40.4451717,
-   "lon": -3.3639433,
+   "lat": 40.4422521,
+   "lon": -3.361237,
    "precision": "direccion"
   },
   {
@@ -402,25 +290,9 @@
      "21:00"
     ]
    ],
-   "lat": 40.44609,
-   "lon": -3.591968,
+   "lat": 40.4448872,
+   "lon": -3.5869776,
    "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-12",
-   "municipio": "Madrid",
-   "lugar": "Evento Face",
-   "direccion": "C/ Principal, 16 Pabellón de Cristal Casa de Campo",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:30",
-     "13:45"
-    ]
-   ],
-   "lat": 40.416782,
-   "lon": -3.703507,
-   "precision": "municipio"
   },
   {
    "fecha": "2026-12-12",
@@ -429,6 +301,10 @@
    "direccion": "C/ Fuencarral, 121",
    "tipo": "M",
    "horarios": [
+    [
+     "09:45",
+     "14:15"
+    ],
     [
      "16:45",
      "21:15"
@@ -498,8 +374,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.44609,
-   "lon": -3.591968,
+   "lat": 40.4448872,
+   "lon": -3.5869776,
    "precision": "direccion"
   },
   {
@@ -694,8 +570,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.4036126,
-   "lon": -3.7013489,
+   "lat": 40.4035698,
+   "lon": -3.7014561,
    "precision": "direccion"
   },
   {
@@ -726,8 +602,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.4838474,
-   "lon": -3.6083014,
+   "lat": 40.4863144,
+   "lon": -3.6082704,
    "precision": "direccion"
   },
   {
@@ -822,8 +698,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.3956295,
-   "lon": -3.6801486,
+   "lat": 40.4036427,
+   "lon": -3.6890776,
    "precision": "direccion"
   },
   {
@@ -886,8 +762,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.5337982,
-   "lon": -3.6548768,
+   "lat": 40.5354818,
+   "lon": -3.6417842,
    "precision": "direccion"
   },
   {
@@ -900,6 +776,38 @@
     [
      "10:30",
      "20:30"
+    ]
+   ],
+   "lat": 40.416782,
+   "lon": -3.703507,
+   "precision": "municipio"
+  },
+  {
+   "fecha": "2026-12-16",
+   "municipio": "Madrid",
+   "lugar": "C/ Alcalá, 634",
+   "direccion": "C/ Alcalá, 634, junto Metro",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.4486792,
+   "lon": -3.6088304,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-16",
+   "municipio": "Madrid",
+   "lugar": "C/ Téllez, s/n",
+   "direccion": "Plaza de Daoiz y Velarde por C/ Téllez",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
     ]
    ],
    "lat": 40.416782,
@@ -923,6 +831,134 @@
    "precision": "verificada"
   },
   {
+   "fecha": "2026-12-16",
+   "municipio": "Madrid",
+   "lugar": "Sierra Toledana, esquina Cno. Valderribas",
+   "direccion": "C/ Sierra Toledana, 3",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.3999192,
+   "lon": -3.6610063,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-16",
+   "municipio": "San Sebastián de los Reyes",
+   "lugar": "Parroquia Nuestra Señora Vid",
+   "direccion": "Avenida Independencia, frente nº 15",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.5534756,
+   "lon": -3.6350625,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-16",
+   "municipio": "Villanueva de la Cañada",
+   "lugar": "VILLANUEVA DE LA CAÑADA C/ Cristo",
+   "direccion": "C/ Cristo, 27",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:15",
+     "20:45"
+    ]
+   ],
+   "lat": 40.4489149,
+   "lon": -4.0004178,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-17",
+   "municipio": "Boadilla del Monte",
+   "lugar": "Avenida Siglo XXI - Plaza Virgen María",
+   "direccion": "Glorieta Virgen María",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.4057896,
+   "lon": -3.8961837,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-17",
+   "municipio": "Leganés",
+   "lugar": "C.C. Rigoberta Menchu",
+   "direccion": "Avenida Rey Juan Carlos I, 83",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.3368473,
+   "lon": -3.7408817,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-17",
+   "municipio": "Leganés",
+   "lugar": "Sonepar",
+   "direccion": "C/ de Eduardo Torroja, 37",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:00",
+     "14:00"
+    ]
+   ],
+   "lat": 40.3188575,
+   "lon": -3.7442919,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-17",
+   "municipio": "Madrid",
+   "lugar": "C/ Clara del Rey, 59",
+   "direccion": "C/ Clara del Rey, 55",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.4432006,
+   "lon": -3.6690546,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-17",
+   "municipio": "Madrid",
+   "lugar": "CC Arturo Soria",
+   "direccion": "C/ Arturo Soria, 126",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.4499832,
+   "lon": -3.6507565,
+   "precision": "direccion"
+  },
+  {
    "fecha": "2026-12-17",
    "municipio": "Madrid",
    "lugar": "Gran Vía (Red de San Luis)",
@@ -937,6 +973,218 @@
    "lat": 40.42,
    "lon": -3.7017,
    "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-17",
+   "municipio": "Madrid",
+   "lugar": "Ies Ciudad De Los Muchachos",
+   "direccion": "C/ Santa Marta, 15",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:00",
+     "14:00"
+    ]
+   ],
+   "lat": 40.4024393,
+   "lon": -3.6620786,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-17",
+   "municipio": "Madrid",
+   "lugar": "Lpr",
+   "direccion": "Av. Arroyo del Santo 4-6",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:00",
+     "14:00"
+    ]
+   ],
+   "lat": 40.4537116,
+   "lon": -3.6218558,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-17",
+   "municipio": "Madrid",
+   "lugar": "MADRID RIO ( Virgen del Puerto Pº Juan Duque)",
+   "direccion": "Pº Virgen del Puerto, 39",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.416782,
+   "lon": -3.703507,
+   "precision": "municipio"
+  },
+  {
+   "fecha": "2026-12-17",
+   "municipio": "Madrid",
+   "lugar": "NATURGY-Av. América",
+   "direccion": "Avenida de América, 38",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:00",
+     "14:00"
+    ]
+   ],
+   "lat": 40.4381868,
+   "lon": -3.6767039,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-17",
+   "municipio": "Madrid",
+   "lugar": "TELLEZ s/n",
+   "direccion": "Plaza de Daoiz y Velarde por C/ Téllez",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.416782,
+   "lon": -3.703507,
+   "precision": "municipio"
+  },
+  {
+   "fecha": "2026-12-17",
+   "municipio": "Móstoles",
+   "lugar": "Cuimo",
+   "direccion": "C/ Marquetería, 1",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:00",
+     "14:00"
+    ]
+   ],
+   "lat": 40.3425403,
+   "lon": -3.8597151,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-18",
+   "municipio": "Alcalá de Henares",
+   "lugar": "Plaza Cuatro Caños",
+   "direccion": "C/ Libreros, 27 junto Facultad de Derecho/Vía Complutense, 53",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.4852591,
+   "lon": -3.3624512,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-18",
+   "municipio": "Alcobendas",
+   "lugar": "C/ Camilo José Cela, 14-16",
+   "direccion": "Av. Camilo José Cela, 14-16",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.5400082,
+   "lon": -3.6358494,
+   "precision": "municipio"
+  },
+  {
+   "fecha": "2026-12-18",
+   "municipio": "Alcorcón",
+   "lugar": "C/ Mayor esquina C/ Sevilla",
+   "direccion": "C/ Mayor esquina C/ Sevilla",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.3488589,
+   "lon": -3.8277335,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-18",
+   "municipio": "Boadilla del Monte",
+   "lugar": "Avenida Siglo XXI / Plaza Virgen María",
+   "direccion": "Glorieta Virgen María",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:00",
+     "14:00"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.4057896,
+   "lon": -3.8961837,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-18",
+   "municipio": "Collado Villalba",
+   "lugar": "Urbanización Los Belgas",
+   "direccion": "C/ Batalla de Bailén, 7, junto a la Biblioteca",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.6314,
+   "lon": -4.0069,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-18",
+   "municipio": "Madrid",
+   "lugar": "Avenida Ensanche de Vallecas - Valdecarros",
+   "direccion": "Avenida Ensanche de Vallecas, 106",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.360957,
+   "lon": -3.5948201,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-18",
+   "municipio": "Madrid",
+   "lugar": "Avenida de los Poblados, 103",
+   "direccion": "Avenida de los Poblados, 103",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.3738013,
+   "lon": -3.7184713,
+   "precision": "direccion"
   },
   {
    "fecha": "2026-12-18",
@@ -955,6 +1203,38 @@
    "precision": "verificada"
   },
   {
+   "fecha": "2026-12-18",
+   "municipio": "Majadahonda",
+   "lugar": "Plaza de los Jardinillos",
+   "direccion": "Pl. de los Jardinillos, C/ Dr. Calero, 17",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.4741,
+   "lon": -3.8726,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-18",
+   "municipio": "Torrejón de la Calzada",
+   "lugar": "Torrejón de la Calzada",
+   "direccion": "C/ Real, 23 en Casa de la Cultura",
+   "tipo": "S",
+   "horarios": [
+    [
+     "17:15",
+     "20:35"
+    ]
+   ],
+   "lat": 40.2006804,
+   "lon": -3.7993298,
+   "precision": "municipio"
+  },
+  {
    "fecha": "2026-12-19",
    "municipio": "Madrid",
    "lugar": "Glorieta de Bilbao (Fuencarral)",
@@ -987,6 +1267,110 @@
    "precision": "verificada"
   },
   {
+   "fecha": "2026-12-19",
+   "municipio": "Pedrezuela",
+   "lugar": "Pedrezuela",
+   "direccion": "Paseo de la Ermita",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:15",
+     "13:45"
+    ]
+   ],
+   "lat": 40.745115,
+   "lon": -3.6030388,
+   "precision": "municipio"
+  },
+  {
+   "fecha": "2026-12-19",
+   "municipio": "Pinto",
+   "lugar": "Pinto-Av. Antonio López (Mercadona)",
+   "direccion": "Av Pintor Antonio López junto a Parroquia",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:00",
+     "13:45"
+    ],
+    [
+     "17:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.2527749,
+   "lon": -3.6997717,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-19",
+   "municipio": "Torrelodones",
+   "lugar": "Torrelodones-C.C. Espacio SM",
+   "direccion": "Avenida Fontanilla, 1 junto entada parking",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:00",
+     "14:00"
+    ]
+   ],
+   "lat": 40.5681157,
+   "lon": -3.920252,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-19",
+   "municipio": "Villanueva de la Cañada",
+   "lugar": "Villanueva De La Cañada",
+   "direccion": "C/ Cristo, 27",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:15",
+     "13:45"
+    ]
+   ],
+   "lat": 40.4489149,
+   "lon": -4.0004178,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-20",
+   "municipio": "Becerril de la Sierra",
+   "lugar": "Becerril de la Sierra",
+   "direccion": "Plaza de la Constitución",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:30",
+     "13:30"
+    ]
+   ],
+   "lat": 40.7162891,
+   "lon": -3.9890432,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-20",
+   "municipio": "Daganzo de Arriba",
+   "lugar": "Daganzo De Arriba",
+   "direccion": "C/ Gustavo Adolfo Bécquer",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:15",
+     "13:45"
+    ],
+    [
+     "17:15",
+     "20:45"
+    ]
+   ],
+   "lat": 40.5463181,
+   "lon": -3.4608951,
+   "precision": "direccion"
+  },
+  {
    "fecha": "2026-12-20",
    "municipio": "Madrid",
    "lugar": "Glorieta de Bilbao (Fuencarral)",
@@ -1017,6 +1401,38 @@
    "lat": 40.42,
    "lon": -3.7017,
    "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-20",
+   "municipio": "Madrid",
+   "lugar": "Parroquia Ntra. Sra. De Europa",
+   "direccion": "Pº Juan Antonio Vallejo- Najera Botas frente nº 25 (acera pares)",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:00",
+     "14:00"
+    ]
+   ],
+   "lat": 40.416782,
+   "lon": -3.703507,
+   "precision": "municipio"
+  },
+  {
+   "fecha": "2026-12-20",
+   "municipio": "San Sebastián de los Reyes",
+   "lugar": "San Sebastián de los Reyes-Avda. Navarrondán",
+   "direccion": "Av. Navarrondán, 43 Jto. Parroquia",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:00",
+     "14:00"
+    ]
+   ],
+   "lat": 40.5639815,
+   "lon": -3.6299574,
+   "precision": "direccion"
   }
  ]
 }
