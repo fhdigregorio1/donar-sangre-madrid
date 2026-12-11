@@ -1,103 +1,7 @@
 {
- "actualizado": "2026-12-11T04:49:34+00:00",
+ "actualizado": "2026-12-11T22:05:34+00:00",
  "fuente": "https://donarsangre.sanidadmadrid.org/moviles.aspx",
  "entradas": [
-  {
-   "fecha": "2026-12-10",
-   "municipio": "Fuenlabrada",
-   "lugar": "Parroquia Nuestra Señora de Belén",
-   "direccion": "C/ Zamora esq. Avenida Las Provincias junto CC Fuenlabrada",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "20:45"
-    ]
-   ],
-   "lat": 40.3187291,
-   "lon": -3.7542392,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-10",
-   "municipio": "Madrid",
-   "lugar": "C/ General Ricardos, 164 (Metro Oporto)",
-   "direccion": "C/ General Ricardos, 164-148",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.416782,
-   "lon": -3.703507,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-12-10",
-   "municipio": "Madrid",
-   "lugar": "C/ Riscos de Polanco, 3-5 (Metro Lacoma)",
-   "direccion": "C/ Riscos de Polanco, 3-5",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.416782,
-   "lon": -3.703507,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-12-10",
-   "municipio": "Madrid",
-   "lugar": "Gran Vía (Red de San Luis)",
-   "direccion": "C/ Gran Vía esq. C/ Montera",
-   "tipo": "M",
-   "horarios": [
-    [
-     "11:00",
-     "20:45"
-    ]
-   ],
-   "lat": 40.42,
-   "lon": -3.7017,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-12-10",
-   "municipio": "Madrid",
-   "lugar": "REPSOL (Méndez Álvaro)",
-   "direccion": "C/ Méndez Álvaro, 44",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "14:00"
-    ]
-   ],
-   "lat": 40.3932415,
-   "lon": -3.6777419,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-10",
-   "municipio": "San Sebastián de los Reyes",
-   "lugar": "C.Co La Viña",
-   "direccion": "Avenida de la Sierra, 41",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.548365,
-   "lon": -3.6330867,
-   "precision": "direccion"
-  },
   {
    "fecha": "2026-12-11",
    "municipio": "Alcalá de Henares",
@@ -222,8 +126,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.44609,
-   "lon": -3.591968,
+   "lat": 40.4448872,
+   "lon": -3.5869776,
    "precision": "direccion"
   },
   {
@@ -254,8 +158,8 @@
      "20:45"
     ]
    ],
-   "lat": 40.4451717,
-   "lon": -3.3639433,
+   "lat": 40.4407603,
+   "lon": -3.3575323,
    "precision": "direccion"
   },
   {
@@ -290,8 +194,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.44609,
-   "lon": -3.591968,
+   "lat": 40.4448872,
+   "lon": -3.5869776,
    "precision": "direccion"
   },
   {
@@ -374,8 +278,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.44609,
-   "lon": -3.591968,
+   "lat": 40.4448872,
+   "lon": -3.5869776,
    "precision": "direccion"
   },
   {
@@ -570,8 +474,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.4035698,
-   "lon": -3.7014561,
+   "lat": 40.401884,
+   "lon": -3.7001564,
    "precision": "direccion"
   },
   {
@@ -698,8 +602,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.3932415,
-   "lon": -3.6777419,
+   "lat": 40.3967417,
+   "lon": -3.6814135,
    "precision": "direccion"
   },
   {
@@ -746,8 +650,8 @@
      "20:45"
     ]
    ],
-   "lat": 40.2396605,
-   "lon": -3.7728828,
+   "lat": 40.2448881,
+   "lon": -3.7740998,
    "precision": "direccion"
   },
   {
@@ -922,8 +826,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.3188575,
-   "lon": -3.7442919,
+   "lat": 40.3179965,
+   "lon": -3.7446902,
    "precision": "direccion"
   },
   {
@@ -1034,8 +938,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.4437564,
-   "lon": -3.6631871,
+   "lat": 40.4381868,
+   "lon": -3.6767039,
    "precision": "direccion"
   },
   {
@@ -1166,8 +1070,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.3742203,
-   "lon": -3.6158161,
+   "lat": 40.360957,
+   "lon": -3.5948201,
    "precision": "direccion"
   },
   {
@@ -1346,8 +1250,8 @@
      "13:30"
     ]
    ],
-   "lat": 40.7162891,
-   "lon": -3.9890432,
+   "lat": 40.7164292,
+   "lon": -3.9891098,
    "precision": "direccion"
   },
   {
