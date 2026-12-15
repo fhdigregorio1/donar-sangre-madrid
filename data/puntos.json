@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T22:52:20+00:00",
+ "actualizado": "2026-12-15T08:59:08+00:00",
  "fuente": "https://donarsangre.sanidadmadrid.org/moviles.aspx",
  "entradas": [
   {
@@ -99,170 +99,6 @@
    "precision": "direccion"
   },
   {
-   "fecha": "2026-12-14",
-   "municipio": "Alcalá de Henares",
-   "lugar": "Avenida Lope de Figueroa, 39",
-   "direccion": "Avenida Lope de Figueroa, 16",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "20:45"
-    ]
-   ],
-   "lat": 40.4866481,
-   "lon": -3.3504822,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-14",
-   "municipio": "Alcobendas",
-   "lugar": "C/ Marquesa Viuda de Aldama, 13",
-   "direccion": "Plaza de Felipe Álvarez Gadea",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.5400082,
-   "lon": -3.6358494,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-12-14",
-   "municipio": "Alcorcón",
-   "lugar": "Centro Educativo Fuenllana",
-   "direccion": "C/ Fuente del Espino, s/n",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "14:00"
-    ]
-   ],
-   "lat": 40.3394304,
-   "lon": -3.8541715,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-14",
-   "municipio": "Aranjuez",
-   "lugar": "ARANJUEZ-IES Loyola",
-   "direccion": "C/ Valeras, 24",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:15",
-     "20:30"
-    ]
-   ],
-   "lat": 40.0268475,
-   "lon": -3.6105373,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-14",
-   "municipio": "Aranjuez",
-   "lugar": "Plaza de la Constitución (Ayuntamiento)",
-   "direccion": "Plaza de la Constitución",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:15",
-     "20:30"
-    ]
-   ],
-   "lat": 40.0322,
-   "lon": -3.6036,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-12-14",
-   "municipio": "Colmenar Viejo",
-   "lugar": "C/ Molino de Viento, 13",
-   "direccion": "C/ Molino de Viento, 13 junto CC El Mirador",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:15",
-     "20:45"
-    ]
-   ],
-   "lat": 40.6648181,
-   "lon": -3.7726922,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-14",
-   "municipio": "Madrid",
-   "lugar": "Barrio Concepción",
-   "direccion": "C/ Martínez Villergas- Frente Nº 3",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.445524,
-   "lon": -3.6566948,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-14",
-   "municipio": "Madrid",
-   "lugar": "C/ Embajadores, 72 - Ronda de Valencia, 3",
-   "direccion": "C/ Embajadores, 86-88",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "14:00"
-    ],
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.4035698,
-   "lon": -3.7014561,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-14",
-   "municipio": "Madrid",
-   "lugar": "Gran Vía (Red de San Luis)",
-   "direccion": "C/ Gran Vía esq. C/ Montera",
-   "tipo": "M",
-   "horarios": [
-    [
-     "11:00",
-     "20:45"
-    ]
-   ],
-   "lat": 40.42,
-   "lon": -3.7017,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-12-14",
-   "municipio": "Madrid",
-   "lugar": "Valdebebas",
-   "direccion": "Avenida Manuel Fraga Iribarne, 25",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.4838474,
-   "lon": -3.6083014,
-   "precision": "direccion"
-  },
-  {
    "fecha": "2026-12-15",
    "municipio": "Colmenar Viejo",
    "lugar": "C/ Molino de Viento, 13",
@@ -354,8 +190,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.4036427,
-   "lon": -3.6890776,
+   "lat": 40.3921471,
+   "lon": -3.6761917,
    "precision": "direccion"
   },
   {
@@ -578,8 +414,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.3188575,
-   "lon": -3.7442919,
+   "lat": 40.3179965,
+   "lon": -3.7446902,
    "precision": "direccion"
   },
   {
@@ -658,8 +494,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.4518264,
-   "lon": -3.6213916,
+   "lat": 40.4537116,
+   "lon": -3.6218558,
    "precision": "direccion"
   },
   {
@@ -838,8 +674,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.3738217,
-   "lon": -3.7196731,
+   "lat": 40.3728973,
+   "lon": -3.7107484,
    "precision": "direccion"
   },
   {
