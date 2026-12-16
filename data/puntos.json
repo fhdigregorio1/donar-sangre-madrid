@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T08:59:08+00:00",
+ "actualizado": "2026-12-16T01:20:02+00:00",
  "fuente": "https://donarsangre.sanidadmadrid.org/moviles.aspx",
  "entradas": [
   {
@@ -65,22 +65,6 @@
    "lat": 40.4933095,
    "lon": -3.8758396,
    "precision": "municipio"
-  },
-  {
-   "fecha": "2026-12-11",
-   "municipio": "Madrid",
-   "lugar": "Centro Comercial La Vaguada",
-   "direccion": "Avenida Monforte de Lemos, 107",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.4787273,
-   "lon": -3.7063521,
-   "precision": "direccion"
   },
   {
    "fecha": "2026-12-12",
@@ -238,8 +222,8 @@
      "20:45"
     ]
    ],
-   "lat": 40.2396605,
-   "lon": -3.7728828,
+   "lat": 40.2448881,
+   "lon": -3.7740998,
    "precision": "direccion"
   },
   {
@@ -414,8 +398,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.3179965,
-   "lon": -3.7446902,
+   "lat": 40.3188575,
+   "lon": -3.7442919,
    "precision": "direccion"
   },
   {
@@ -526,8 +510,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.4479924,
-   "lon": -3.6517033,
+   "lat": 40.4502446,
+   "lon": -3.5940062,
    "precision": "direccion"
   },
   {
@@ -674,8 +658,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.3728973,
-   "lon": -3.7107484,
+   "lat": 40.373742,
+   "lon": -3.7209552,
    "precision": "direccion"
   },
   {
@@ -790,8 +774,8 @@
      "20:45"
     ]
    ],
-   "lat": 40.2532122,
-   "lon": -3.699416,
+   "lat": 40.2527749,
+   "lon": -3.6997717,
    "precision": "direccion"
   },
   {
@@ -925,6 +909,170 @@
    "lat": 40.5639815,
    "lon": -3.6299574,
    "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-21",
+   "municipio": "Madrid",
+   "lugar": "C/ Antonio López, 53",
+   "direccion": "C/ Antonio López, 59",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:00",
+     "14:00"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.394634,
+   "lon": -3.7088782,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-21",
+   "municipio": "Madrid",
+   "lugar": "C/ Guareña - C. Co Plaza Aluche",
+   "direccion": "C/ Guareña, 21 junto lateral Farmacia",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:00",
+     "14:00"
+    ]
+   ],
+   "lat": 40.3850119,
+   "lon": -3.7661082,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-21",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-22",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-23",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-24",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "14:15"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-26",
+   "municipio": "Madrid",
+   "lugar": "Glorieta de Bilbao (Fuencarral)",
+   "direccion": "C/ Fuencarral, 121",
+   "tipo": "M",
+   "horarios": [
+    [
+     "16:45",
+     "21:15"
+    ]
+   ],
+   "lat": 40.4305,
+   "lon": -3.7033,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-26",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-27",
+   "municipio": "Madrid",
+   "lugar": "Glorieta de Bilbao (Fuencarral)",
+   "direccion": "C/ Fuencarral, 121",
+   "tipo": "M",
+   "horarios": [
+    [
+     "16:45",
+     "21:15"
+    ]
+   ],
+   "lat": 40.4305,
+   "lon": -3.7033,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-27",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
   }
  ]
 }
