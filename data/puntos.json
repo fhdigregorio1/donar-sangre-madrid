@@ -1,135 +1,7 @@
 {
- "actualizado": "2026-12-16T20:28:05+00:00",
+ "actualizado": "2026-12-17T11:46:13+00:00",
  "fuente": "https://donarsangre.sanidadmadrid.org/moviles.aspx",
  "entradas": [
-  {
-   "fecha": "2026-12-16",
-   "municipio": "Alcobendas",
-   "lugar": "Konecta M1",
-   "direccion": "Av. Valportillo Frente Konecta",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "14:00"
-    ]
-   ],
-   "lat": 40.5354818,
-   "lon": -3.6417842,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-16",
-   "municipio": "Madrid",
-   "lugar": "Avenida Complutense (Metro Ciudad Universitaria)",
-   "direccion": "Avenida Complutense, explanada frente a Metro",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:30",
-     "20:30"
-    ]
-   ],
-   "lat": 40.416782,
-   "lon": -3.703507,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-12-16",
-   "municipio": "Madrid",
-   "lugar": "C/ Alcalá, 634",
-   "direccion": "C/ Alcalá, 634, junto Metro",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.4486792,
-   "lon": -3.6088304,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-16",
-   "municipio": "Madrid",
-   "lugar": "C/ Téllez, s/n",
-   "direccion": "Plaza de Daoiz y Velarde por C/ Téllez",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.416782,
-   "lon": -3.703507,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-12-16",
-   "municipio": "Madrid",
-   "lugar": "Gran Vía (Red de San Luis)",
-   "direccion": "C/ Gran Vía esq. C/ Montera",
-   "tipo": "M",
-   "horarios": [
-    [
-     "11:00",
-     "20:45"
-    ]
-   ],
-   "lat": 40.42,
-   "lon": -3.7017,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-12-16",
-   "municipio": "Madrid",
-   "lugar": "Sierra Toledana, esquina Cno. Valderribas",
-   "direccion": "C/ Sierra Toledana, 3",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.3999192,
-   "lon": -3.6610063,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-16",
-   "municipio": "San Sebastián de los Reyes",
-   "lugar": "Parroquia Nuestra Señora Vid",
-   "direccion": "Avenida Independencia, frente nº 15",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.5534756,
-   "lon": -3.6350625,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-16",
-   "municipio": "Villanueva de la Cañada",
-   "lugar": "VILLANUEVA DE LA CAÑADA C/ Cristo",
-   "direccion": "C/ Cristo, 27",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:15",
-     "20:45"
-    ]
-   ],
-   "lat": 40.4489149,
-   "lon": -4.0004178,
-   "precision": "direccion"
-  },
   {
    "fecha": "2026-12-17",
    "municipio": "Boadilla del Monte",
@@ -142,8 +14,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.4057896,
-   "lon": -3.8961837,
+   "lat": 40.4053651,
+   "lon": -3.8966247,
    "precision": "direccion"
   },
   {
@@ -254,8 +126,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.4518264,
-   "lon": -3.6213916,
+   "lat": 40.4537116,
+   "lon": -3.6218558,
    "precision": "direccion"
   },
   {
@@ -286,8 +158,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.4374943,
-   "lon": -3.6774987,
+   "lat": 40.4384426,
+   "lon": -3.6754342,
    "precision": "direccion"
   },
   {
@@ -386,8 +258,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.4057896,
-   "lon": -3.8961837,
+   "lat": 40.4053651,
+   "lon": -3.8966247,
    "precision": "direccion"
   },
   {
@@ -434,8 +306,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.3738217,
-   "lon": -3.7196731,
+   "lat": 40.3732182,
+   "lon": -3.7278838,
    "precision": "direccion"
   },
   {
@@ -550,8 +422,8 @@
      "20:45"
     ]
    ],
-   "lat": 40.2527749,
-   "lon": -3.6997717,
+   "lat": 40.2532122,
+   "lon": -3.699416,
    "precision": "direccion"
   },
   {
@@ -682,8 +554,8 @@
      "14:00"
     ]
    ],
-   "lat": 40.5667835,
-   "lon": -3.6314951,
+   "lat": 40.5639815,
+   "lon": -3.6299574,
    "precision": "direccion"
   },
   {
@@ -814,8 +686,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.4105477,
-   "lon": -3.7368081,
+   "lat": 40.4137372,
+   "lon": -3.727668,
    "precision": "direccion"
   },
   {
@@ -882,8 +754,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.5476058,
-   "lon": -3.6455274,
+   "lat": 40.5422725,
+   "lon": -3.6358965,
    "precision": "direccion"
   },
   {
@@ -1138,8 +1010,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.4694896,
-   "lon": -3.6420702,
+   "lat": 40.4691361,
+   "lon": -3.642714,
    "precision": "direccion"
   },
   {
@@ -1390,8 +1262,8 @@
      "13:40"
     ]
    ],
-   "lat": 40.5848466,
-   "lon": -4.1293523,
+   "lat": 40.5845992,
+   "lon": -4.1294005,
    "precision": "direccion"
   },
   {
