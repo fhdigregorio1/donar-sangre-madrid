@@ -1,199 +1,7 @@
 {
- "actualizado": "2026-12-17T17:22:44+00:00",
+ "actualizado": "2026-12-18T11:27:01+00:00",
  "fuente": "https://donarsangre.sanidadmadrid.org/moviles.aspx",
  "entradas": [
-  {
-   "fecha": "2026-12-17",
-   "municipio": "Boadilla del Monte",
-   "lugar": "Avenida Siglo XXI - Plaza Virgen María",
-   "direccion": "Glorieta Virgen María",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.4057896,
-   "lon": -3.8961837,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-17",
-   "municipio": "Leganés",
-   "lugar": "C.C. Rigoberta Menchu",
-   "direccion": "Avenida Rey Juan Carlos I, 83",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "20:45"
-    ]
-   ],
-   "lat": 40.3368473,
-   "lon": -3.7408817,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-17",
-   "municipio": "Leganés",
-   "lugar": "Sonepar",
-   "direccion": "C/ de Eduardo Torroja, 37",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "14:00"
-    ]
-   ],
-   "lat": 40.3179965,
-   "lon": -3.7446902,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-17",
-   "municipio": "Madrid",
-   "lugar": "C/ Clara del Rey, 59",
-   "direccion": "C/ Clara del Rey, 55",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.4432006,
-   "lon": -3.6690546,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-17",
-   "municipio": "Madrid",
-   "lugar": "CC Arturo Soria",
-   "direccion": "C/ Arturo Soria, 126",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.4499832,
-   "lon": -3.6507565,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-17",
-   "municipio": "Madrid",
-   "lugar": "Gran Vía (Red de San Luis)",
-   "direccion": "C/ Gran Vía esq. C/ Montera",
-   "tipo": "M",
-   "horarios": [
-    [
-     "11:00",
-     "20:45"
-    ]
-   ],
-   "lat": 40.42,
-   "lon": -3.7017,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-12-17",
-   "municipio": "Madrid",
-   "lugar": "Ies Ciudad De Los Muchachos",
-   "direccion": "C/ Santa Marta, 15",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "14:00"
-    ]
-   ],
-   "lat": 40.4024393,
-   "lon": -3.6620786,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-17",
-   "municipio": "Madrid",
-   "lugar": "Lpr",
-   "direccion": "Av. Arroyo del Santo 4-6",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "14:00"
-    ]
-   ],
-   "lat": 40.4537116,
-   "lon": -3.6218558,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-17",
-   "municipio": "Madrid",
-   "lugar": "MADRID RIO ( Virgen del Puerto Pº Juan Duque)",
-   "direccion": "Pº Virgen del Puerto, 39",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.416782,
-   "lon": -3.703507,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-12-17",
-   "municipio": "Madrid",
-   "lugar": "NATURGY-Av. América",
-   "direccion": "Avenida de América, 38",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "14:00"
-    ]
-   ],
-   "lat": 40.4437564,
-   "lon": -3.6631871,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-17",
-   "municipio": "Madrid",
-   "lugar": "TELLEZ s/n",
-   "direccion": "Plaza de Daoiz y Velarde por C/ Téllez",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.416782,
-   "lon": -3.703507,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-12-17",
-   "municipio": "Móstoles",
-   "lugar": "Cuimo",
-   "direccion": "C/ Marquetería, 1",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "14:00"
-    ]
-   ],
-   "lat": 40.3425403,
-   "lon": -3.8597151,
-   "precision": "direccion"
-  },
   {
    "fecha": "2026-12-18",
    "municipio": "Alcalá de Henares",
@@ -258,8 +66,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.4057896,
-   "lon": -3.8961837,
+   "lat": 40.4053651,
+   "lon": -3.8966247,
    "precision": "direccion"
   },
   {
@@ -686,8 +494,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.4140054,
-   "lon": -3.7253558,
+   "lat": 40.4137372,
+   "lon": -3.727668,
    "precision": "direccion"
   },
   {
@@ -718,8 +526,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.4549131,
-   "lon": -3.4797163,
+   "lat": 40.4559026,
+   "lon": -3.4800605,
    "precision": "direccion"
   },
   {
@@ -754,8 +562,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.5422725,
-   "lon": -3.6358965,
+   "lat": 40.545671,
+   "lon": -3.6430538,
    "precision": "direccion"
   },
   {
@@ -898,8 +706,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.4549131,
-   "lon": -3.4797163,
+   "lat": 40.4559026,
+   "lon": -3.4800605,
    "precision": "direccion"
   },
   {
@@ -914,8 +722,8 @@
      "21:00"
     ]
    ],
-   "lat": 40.3736616,
-   "lon": -3.6602185,
+   "lat": 40.3736499,
+   "lon": -3.6602276,
    "precision": "direccion"
   },
   {
@@ -1262,8 +1070,8 @@
      "13:40"
     ]
    ],
-   "lat": 40.5848466,
-   "lon": -4.1293523,
+   "lat": 40.5845992,
+   "lon": -4.1294005,
    "precision": "direccion"
   },
   {
