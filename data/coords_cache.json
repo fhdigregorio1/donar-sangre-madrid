@@ -1,1 +1,247 @@
-{}
+{
+ "alcala de henares|c jose maria pereda 13 en rotonda junto caixabank": {
+  "lat": 40.481954,
+  "lon": -3.363981,
+  "precision": "municipio"
+ },
+ "alcala de henares|c libreros 27 junto facultad de derecho via complutense 53": {
+  "lat": 40.4852591,
+  "lon": -3.3624512,
+  "precision": "direccion"
+ },
+ "alcobendas|av camilo jose cela 14 16": {
+  "lat": 40.5400082,
+  "lon": -3.6358494,
+  "precision": "municipio"
+ },
+ "alcobendas|c constitucion 74 frente bbva": {
+  "lat": 40.5472985,
+  "lon": -3.6455068,
+  "precision": "direccion"
+ },
+ "alcorcon|c mayor esquina c sevilla": {
+  "lat": 40.3488589,
+  "lon": -3.8277335,
+  "precision": "direccion"
+ },
+ "becerril de la sierra|plaza de la constitucion": {
+  "lat": 40.7162891,
+  "lon": -3.9890432,
+  "precision": "direccion"
+ },
+ "boadilla del monte|glorieta virgen maria": {
+  "lat": 40.4057896,
+  "lon": -3.8961837,
+  "precision": "direccion"
+ },
+ "camarma de esteruelas|plaza del paseo s n": {
+  "lat": 40.5486182,
+  "lon": -3.3777947,
+  "precision": "direccion"
+ },
+ "daganzo de arriba|c gustavo adolfo becquer": {
+  "lat": 40.5463181,
+  "lon": -3.4608951,
+  "precision": "direccion"
+ },
+ "el escorial|plaza espana": {
+  "lat": 40.5848466,
+  "lon": -4.1293523,
+  "precision": "direccion"
+ },
+ "galapagar|c guadarrama 66 junto cc la pocilla": {
+  "lat": 40.5828872,
+  "lon": -4.0090314,
+  "precision": "direccion"
+ },
+ "madrid|avenida de los poblados 103": {
+  "lat": 40.3732182,
+  "lon": -3.7278838,
+  "precision": "direccion"
+ },
+ "madrid|avenida donostiarra 20 18 junto farmacia": {
+  "lat": 40.4348009,
+  "lon": -3.6577363,
+  "precision": "direccion"
+ },
+ "madrid|avenida ensanche de vallecas 106": {
+  "lat": 40.360957,
+  "lon": -3.5948201,
+  "precision": "direccion"
+ },
+ "madrid|avenida entrevias esquina c la mancha": {
+  "lat": 40.3736616,
+  "lon": -3.6602185,
+  "precision": "direccion"
+ },
+ "madrid|avenida monforte de lemos 107": {
+  "lat": 40.4787273,
+  "lon": -3.7063521,
+  "precision": "direccion"
+ },
+ "madrid|c antonio lopez 59": {
+  "lat": 40.394634,
+  "lon": -3.7088782,
+  "precision": "direccion"
+ },
+ "madrid|c antonio machado 33": {
+  "lat": 40.2919094,
+  "lon": -3.7493628,
+  "precision": "direccion"
+ },
+ "madrid|c arturo soria 192 esquina c matias turrion": {
+  "lat": 40.4804419,
+  "lon": -3.394971,
+  "precision": "direccion"
+ },
+ "madrid|c ascao 30 frente a metro ascao": {
+  "lat": 40.4298656,
+  "lon": -3.6406413,
+  "precision": "direccion"
+ },
+ "madrid|c camarena 10 centro cultural fernando de los rios": {
+  "lat": 40.416782,
+  "lon": -3.703507,
+  "precision": "municipio"
+ },
+ "madrid|c embajadores 161": {
+  "lat": 40.3954754,
+  "lon": -3.6952469,
+  "precision": "direccion"
+ },
+ "madrid|c fuente del tiro frente n 23": {
+  "lat": 40.3829496,
+  "lon": -3.7793926,
+  "precision": "direccion"
+ },
+ "madrid|c guarena 21 junto lateral farmacia": {
+  "lat": 40.3850119,
+  "lon": -3.7661082,
+  "precision": "direccion"
+ },
+ "madrid|c islas cies 9": {
+  "lat": 40.4808015,
+  "lon": -3.7178735,
+  "precision": "direccion"
+ },
+ "madrid|c julia garcia boutan 7": {
+  "lat": 40.416782,
+  "lon": -3.703507,
+  "precision": "municipio"
+ },
+ "madrid|c mota del cuervo 46": {
+  "lat": 40.4645238,
+  "lon": -3.6326811,
+  "precision": "direccion"
+ },
+ "madrid|c oca 79": {
+  "lat": 40.3883973,
+  "lon": -3.7411967,
+  "precision": "direccion"
+ },
+ "madrid|c palas del rey 18 20 junto metro": {
+  "lat": 40.416782,
+  "lon": -3.703507,
+  "precision": "municipio"
+ },
+ "madrid|c poeta joan maragall 18": {
+  "lat": 40.4567961,
+  "lon": -3.6920093,
+  "precision": "direccion"
+ },
+ "madrid|c principe carlos 40 frente puerta gimnasio": {
+  "lat": 40.4926999,
+  "lon": -3.6540048,
+  "precision": "direccion"
+ },
+ "madrid|c ramon de la serna 24": {
+  "lat": 40.4844284,
+  "lon": -3.7292747,
+  "precision": "direccion"
+ },
+ "madrid|c rios rosas 53": {
+  "lat": 40.4419464,
+  "lon": -3.6963267,
+  "precision": "direccion"
+ },
+ "madrid|glorieta sandro pertini junto edificio arequipa 1": {
+  "lat": 40.4698471,
+  "lon": -3.6427285,
+  "precision": "direccion"
+ },
+ "madrid|p juan antonio vallejo najera botas frente n 25 acera pares": {
+  "lat": 40.416782,
+  "lon": -3.703507,
+  "precision": "municipio"
+ },
+ "madrid|paseo de extremadura 150": {
+  "lat": 40.3987266,
+  "lon": -3.7651413,
+  "precision": "direccion"
+ },
+ "manzanares el real|avenida de madrid 8 frente al dia": {
+  "lat": 40.7261571,
+  "lon": -3.8658524,
+  "precision": "direccion"
+ },
+ "navas del rey|plaza espana": {
+  "lat": 40.3843661,
+  "lon": -4.2515274,
+  "precision": "direccion"
+ },
+ "paracuellos de jarama|avenida juan pablo ii paseo de las camelias junto cc": {
+  "lat": 40.5048527,
+  "lon": -3.5317621,
+  "precision": "municipio"
+ },
+ "pedrezuela|paseo de la ermita": {
+  "lat": 40.745115,
+  "lon": -3.6030388,
+  "precision": "municipio"
+ },
+ "pinto|av pintor antonio lopez junto a parroquia": {
+  "lat": 40.2527749,
+  "lon": -3.6997717,
+  "precision": "direccion"
+ },
+ "rivas vaciamadrid|c de la libertad 17": {
+  "lat": 40.3628846,
+  "lon": -3.5411904,
+  "precision": "direccion"
+ },
+ "san sebastian de los reyes|av navarrondan 43 jto parroquia": {
+  "lat": 40.5639815,
+  "lon": -3.6299574,
+  "precision": "direccion"
+ },
+ "san sebastian de los reyes|avenida de la sierra 2": {
+  "lat": 40.548365,
+  "lon": -3.6330867,
+  "precision": "direccion"
+ },
+ "torrejon de ardoz|plaza espana junto renfe": {
+  "lat": 40.4549131,
+  "lon": -3.4797163,
+  "precision": "direccion"
+ },
+ "torrejon de la calzada|c real 23 en casa de la cultura": {
+  "lat": 40.2006804,
+  "lon": -3.7993298,
+  "precision": "municipio"
+ },
+ "torrelodones|avenida fontanilla 1 junto entada parking": {
+  "lat": 40.5681157,
+  "lon": -3.920252,
+  "precision": "direccion"
+ },
+ "torres de la alameda|paseo de los pozos recinto ferial": {
+  "lat": 40.4021516,
+  "lon": -3.360625,
+  "precision": "municipio"
+ },
+ "villanueva de la canada|c cristo 27": {
+  "lat": 40.4489149,
+  "lon": -4.0004178,
+  "precision": "direccion"
+ }
+}
