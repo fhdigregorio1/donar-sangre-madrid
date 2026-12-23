@@ -1,187 +1,7 @@
 {
- "actualizado": "2026-12-22T12:46:25+00:00",
+ "actualizado": "2026-12-23T12:25:34+00:00",
  "fuente": "https://donarsangre.sanidadmadrid.org/moviles.aspx",
  "entradas": [
-  {
-   "fecha": "2026-12-22",
-   "municipio": "Alcalá de Henares",
-   "lugar": "C/ José María Pereda, 13",
-   "direccion": "C/ José María Pereda, 13 en rotonda junto Caixabank",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "13:45"
-    ],
-    [
-     "17:00",
-     "20:45"
-    ]
-   ],
-   "lat": 40.481954,
-   "lon": -3.363981,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-12-22",
-   "municipio": "Alcobendas",
-   "lugar": "C/ Constitución, 43 7",
-   "direccion": "C/ Constitución, 74 frente BBVA",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.5472985,
-   "lon": -3.6455068,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-22",
-   "municipio": "Madrid",
-   "lugar": "C/ Islas Cíes, 9",
-   "direccion": "C/ Islas Cíes, 9",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.4808015,
-   "lon": -3.7178735,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-22",
-   "municipio": "Madrid",
-   "lugar": "C/ Julia García Boután, esquina C/ Longares",
-   "direccion": "C/ Julia García Boután, 7",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.416782,
-   "lon": -3.703507,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-12-22",
-   "municipio": "Madrid",
-   "lugar": "C/ López de Hoyos esquina C/ Arturo Soria, 196",
-   "direccion": "C/ Arturo Soria, 192 esquina C/ Matías Turrión",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "14:00"
-    ]
-   ],
-   "lat": 40.4804419,
-   "lon": -3.394971,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-22",
-   "municipio": "Madrid",
-   "lugar": "C/ Mota del Cuervo, 48 (Parroquia Santa Rosalía)",
-   "direccion": "C/ Mota del Cuervo, 46",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.4645238,
-   "lon": -3.6326811,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-22",
-   "municipio": "Madrid",
-   "lugar": "Centro Cultural Fernando de los Ríos",
-   "direccion": "C/ Camarena, 10 Centro Cultural Fernando de los Ríos",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.416782,
-   "lon": -3.703507,
-   "precision": "municipio"
-  },
-  {
-   "fecha": "2026-12-22",
-   "municipio": "Madrid",
-   "lugar": "Colegio Fuentelareyna",
-   "direccion": "C/ Ramón de la Serna, 24",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:00",
-     "14:00"
-    ]
-   ],
-   "lat": 40.4844284,
-   "lon": -3.7292747,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-22",
-   "municipio": "Madrid",
-   "lugar": "DONOSTIARRA Av.",
-   "direccion": "Avenida Donostiarra, 20-18 junto Farmacia",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.4348009,
-   "lon": -3.6577363,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-22",
-   "municipio": "Madrid",
-   "lugar": "Gran Vía (Red de San Luis)",
-   "direccion": "C/ Gran Vía esq. C/ Montera",
-   "tipo": "M",
-   "horarios": [
-    [
-     "11:00",
-     "20:45"
-    ]
-   ],
-   "lat": 40.42,
-   "lon": -3.7017,
-   "precision": "verificada"
-  },
-  {
-   "fecha": "2026-12-22",
-   "municipio": "Torrejón de Ardoz",
-   "lugar": "Plaza España (Renfe)",
-   "direccion": "Plaza España junto Renfe",
-   "tipo": "M",
-   "horarios": [
-    [
-     "17:00",
-     "21:00"
-    ]
-   ],
-   "lat": 40.4549131,
-   "lon": -3.4797163,
-   "precision": "direccion"
-  },
   {
    "fecha": "2026-12-23",
    "municipio": "Madrid",
@@ -375,7 +195,7 @@
    "horarios": [
     [
      "11:00",
-     "14:15"
+     "14:45"
     ]
    ],
    "lat": 40.42,
@@ -516,22 +336,6 @@
   },
   {
    "fecha": "2026-12-27",
-   "municipio": "Camarma de Esteruelas",
-   "lugar": "Camarma de Esteruelas",
-   "direccion": "Plaza del Paseo, s/n",
-   "tipo": "M",
-   "horarios": [
-    [
-     "10:15",
-     "13:45"
-    ]
-   ],
-   "lat": 40.5486182,
-   "lon": -3.3777947,
-   "precision": "direccion"
-  },
-  {
-   "fecha": "2026-12-27",
    "municipio": "El Escorial",
    "lugar": "El Escorial",
    "direccion": "Plaza España",
@@ -553,6 +357,10 @@
    "direccion": "C/ Fuencarral, 121",
    "tipo": "M",
    "horarios": [
+    [
+     "10:15",
+     "13:45"
+    ],
     [
      "16:45",
      "21:15"
@@ -625,6 +433,438 @@
    "lat": 40.4021516,
    "lon": -3.360625,
    "precision": "municipio"
+  },
+  {
+   "fecha": "2026-12-28",
+   "municipio": "Alcalá de Henares",
+   "lugar": "El Ensanche .Avenida Miguel de Unamuno",
+   "direccion": "Avenida Miguel de Unamuno, frente a nº 3",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.4949465,
+   "lon": -3.3672794,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-28",
+   "municipio": "Madrid",
+   "lugar": "C/ Cerro Minguete, 14",
+   "direccion": "C/ Cerro Minguete esq. C/ Ventisquero de la Condesa",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.6899211,
+   "lon": -4.0708534,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-28",
+   "municipio": "Madrid",
+   "lugar": "Centro Comercial Colombia",
+   "direccion": "C/ Manizales Jto CC. Colombia",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.4729096,
+   "lon": -3.6370003,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-28",
+   "municipio": "Madrid",
+   "lugar": "Centro Comercial Las Rosas",
+   "direccion": "Avenida Guadalajara, 2 frente a CC Las Rosas",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:00",
+     "14:00"
+    ]
+   ],
+   "lat": 40.5665937,
+   "lon": -3.5046267,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-28",
+   "municipio": "Madrid",
+   "lugar": "Ciudad Lineal",
+   "direccion": "Av. Hermanos García Noblejas, 1",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.4377465,
+   "lon": -3.637648,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-28",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-28",
+   "municipio": "Madrid",
+   "lugar": "Paseo Alameda de Osuna, 65",
+   "direccion": "C/ Rioja esquina C/ Corbeta, junto Metro donde el Bibliobus",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:00",
+     "14:00"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.3458276,
+   "lon": -3.827955,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-28",
+   "municipio": "Madrid",
+   "lugar": "Plaza República Dominicana",
+   "direccion": "Plaza República Dominicana Esq C.Príncipe De Vergara 266",
+   "tipo": "M",
+   "horarios": [
+    [
+     "16:45",
+     "21:00"
+    ]
+   ],
+   "lat": 40.3106902,
+   "lon": -3.4531807,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-28",
+   "municipio": "Madrid",
+   "lugar": "Urb. Arroyo Fresno",
+   "direccion": "C/ María de Maeztu, 116",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.4938342,
+   "lon": -3.7235463,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-28",
+   "municipio": "Rivas-Vaciamadrid",
+   "lugar": "Rivas Futura (estacionamiento)",
+   "direccion": "Av. Aurelio Álvarez, 4, frente a Cafetería Williamsburg",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:15",
+     "13:45"
+    ],
+    [
+     "17:45",
+     "20:45"
+    ]
+   ],
+   "lat": 40.3416,
+   "lon": -3.5221,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-29",
+   "municipio": "Colmenar del Arroyo",
+   "lugar": "Colmenar del Arroyo",
+   "direccion": "Avenida de la Constitución, aula 2 del Centro Deportivo Cultural el Corralizo",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:30",
+     "20:30"
+    ]
+   ],
+   "lat": 40.4179997,
+   "lon": -4.1972768,
+   "precision": "municipio"
+  },
+  {
+   "fecha": "2026-12-29",
+   "municipio": "Fuenlabrada",
+   "lugar": "C. Co. Plaza Estación",
+   "direccion": "C/ Hungría, 8, junto a Plaza Ayuntamiento",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:15",
+     "20:40"
+    ]
+   ],
+   "lat": 40.283,
+   "lon": -3.801,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-29",
+   "municipio": "Madrid",
+   "lugar": "Avenida de la Peseta",
+   "direccion": "Av. de la Peseta, 68",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:00",
+     "14:00"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.362,
+   "lon": -3.7554,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-29",
+   "municipio": "Madrid",
+   "lugar": "Butarque (Berrocal)",
+   "direccion": "C/ Berrocal, 5",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:00",
+     "14:00"
+    ],
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.3409993,
+   "lon": -3.6751275,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-29",
+   "municipio": "Madrid",
+   "lugar": "C/ Caleruega, 20 esquina C/ Condado Treviño",
+   "direccion": "C/ Condado Treviño esquina Avenida de San Luis",
+   "tipo": "M",
+   "horarios": [
+    [
+     "16:45",
+     "21:00"
+    ]
+   ],
+   "lat": 40.4805712,
+   "lon": -3.6690206,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-29",
+   "municipio": "Madrid",
+   "lugar": "C/ Camino Viejo de Leganés, 138",
+   "direccion": "C/ Camino Viejo de Leganés, 138",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.3563461,
+   "lon": -3.7354437,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-29",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-29",
+   "municipio": "Madrid",
+   "lugar": "Plaza República Dominicana",
+   "direccion": "Plaza República Dominicana Esq C.Príncipe De Vergara, 266",
+   "tipo": "M",
+   "horarios": [
+    [
+     "16:45",
+     "21:00"
+    ]
+   ],
+   "lat": 40.3106902,
+   "lon": -3.4531807,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-29",
+   "municipio": "Torrejón de Ardoz",
+   "lugar": "C/ Hilados con Siliceo",
+   "direccion": "C/ Amoniaco, 20C perpendicular a Avenida Circunvalación",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.4587767,
+   "lon": -3.4793343,
+   "precision": "municipio"
+  },
+  {
+   "fecha": "2026-12-29",
+   "municipio": "Tres Cantos",
+   "lugar": "Avenida Colmenar Viejo",
+   "direccion": "Avenida Colmenar Viejo esquina C/ Maliciosa",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.6149916,
+   "lon": -3.7114467,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-30",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-30",
+   "municipio": "Tres Cantos",
+   "lugar": "Avenida Colmenar Viejo",
+   "direccion": "Avenida Colmenar Viejo, esquina C/ Maliciosa",
+   "tipo": "M",
+   "horarios": [
+    [
+     "17:00",
+     "21:00"
+    ]
+   ],
+   "lat": 40.6149916,
+   "lon": -3.7114467,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2026-12-31",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "14:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2026-12-31",
+   "municipio": "Tres Cantos",
+   "lugar": "Avenida Colmenar Viejo",
+   "direccion": "Avenida Colmenar Viejo esquina C/ Maliciosa",
+   "tipo": "M",
+   "horarios": [
+    [
+     "10:00",
+     "14:00"
+    ]
+   ],
+   "lat": 40.6149916,
+   "lon": -3.7114467,
+   "precision": "direccion"
+  },
+  {
+   "fecha": "2027-01-02",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
+  },
+  {
+   "fecha": "2027-01-03",
+   "municipio": "Madrid",
+   "lugar": "Gran Vía (Red de San Luis)",
+   "direccion": "C/ Gran Vía esq. C/ Montera",
+   "tipo": "M",
+   "horarios": [
+    [
+     "11:00",
+     "20:45"
+    ]
+   ],
+   "lat": 40.42,
+   "lon": -3.7017,
+   "precision": "verificada"
   }
  ]
 }
